@@ -1,0 +1,19 @@
+{
+  "name": "prompt-optimizer",
+  "displayName": "Prompt Optimizer",
+  "version": "1.0.0",
+  "description": "Iteratively evaluate and optimize prompts and rules using a 6-dimension scoring system. Auto-detects Prompt vs Rules mode and applies the matching scoring criteria.",
+  "author": {
+    "name": "yuanlimingzi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prompt-engineering",
+    "prompt-optimization",
+    "scoring",
+    "rules",
+    "cursor-rules",
+    "iterative",
+    "evaluation"
+  ]
+}
