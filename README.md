@@ -77,7 +77,7 @@ Verdict:  No validation rules, no error handling spec, no database choice.
 
 ```bash
 # Clone the repo
-git clone https://github.com/yuanlimingzi/prompt-optimizer.git
+git https://github.com/ylmz-smz/prompt-optimizer
 
 # Copy the skill files
 cp -r prompt-optimizer/skills/prompt-optimizer ~/.agents/skills/
